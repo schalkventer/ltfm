@@ -24,3 +24,7 @@ dist-ssr
 *.sw?
 
 .history
+*storybook.log
+storybook-static
+
+cache

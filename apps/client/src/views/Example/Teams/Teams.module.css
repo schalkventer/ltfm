@@ -1,0 +1,29 @@
+.wrapper {
+  display: flex;
+  gap: 1rem;
+  padding: 0.5rem;
+  cursor: pointer;
+
+  &:hover {
+    background: rgba(0, 0, 0, 0.05);
+  }
+}
+
+.label {
+  color: blue;
+}
+
+.subtitle {
+  color: red;
+}
+
+.icon {
+  background: black;
+  color: white;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

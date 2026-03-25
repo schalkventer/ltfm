@@ -3,10 +3,17 @@
     "private": true,
     "scripts": {
         "dev:client": "npm run dev -w apps/client",
-        "dev:server": "npm run dev -w apps/server"
+        "dev:server": "npm run dev -w apps/server",
+        "storybook": "npm run storybook -w apps/client",
+        "docs": "vitepress dev -p 6007 --open",
+        "typecheck": "npm run typecheck -w apps/client && npm run typecheck -w apps/server"
     },
     "workspaces": [
         "apps/*",
         "packages/*"
-    ]
+    ],
+    "devDependencies": {
+        "vitepress": "^1.6.4",
+        "vitepress-dynamic-sidebar": "^0.0.7"
+    }
 }
